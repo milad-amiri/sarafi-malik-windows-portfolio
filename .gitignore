@@ -1,0 +1,7 @@
+Data/
+*.db
+*.sqlite*
+*.bak
+*.exe
+bin/
+obj/
